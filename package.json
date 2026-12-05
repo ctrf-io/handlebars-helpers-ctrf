@@ -50,7 +50,7 @@
 		"ansi-to-html": "0.7.2",
 		"ctrf": "0.6.0",
 		"handlebars": "4.7.10",
-		"minimatch": "11.0.9"
+		"minimatch": "11.0.10"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
